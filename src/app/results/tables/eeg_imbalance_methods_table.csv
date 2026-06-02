@@ -1,0 +1,7 @@
+Method,How it helps,Best use,Risk
+Class-weighted loss,Penalizes minority-class mistakes more,Baseline for deep models and SVM/logistic,May over-focus on noisy minority samples
+Random undersampling,Reduces majority samples for balanced training,Quick baseline with large majority class,Loses potentially useful data
+Random oversampling,Duplicates minority samples,Small datasets needing simple balancing,Overfitting duplicated patterns
+SMOTE / feature-space synthesis,Generates synthetic minority points,Hand-crafted feature pipelines,Can create unrealistic EEG features if manifold is complex
+EEG augmentation,Adds realistic variability to minority trials,Deep learning on raw/TF EEG,Bad augmentation can corrupt label semantics
+Threshold tuning + PR-AUC,Optimizes operating point for minority detection,Deployment and model selection,Needs validation set representative of deployment

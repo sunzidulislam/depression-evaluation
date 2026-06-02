@@ -1,0 +1,6 @@
+Scenario,Feature strategy,Classifier,Why,Risk
+"Very small n, high-dimensional features",Aggressive reduction (PCA/ICA) + robust handcrafted EEG descriptors,Linear SVM / L2 Logistic Regression,Low-variance linear decision boundary with regularization,Underfitting if classes are non-linear
+"Small n, moderate nonlinearity",Band-power + Hjorth + entropy + channel summary stats,RBF SVM (small grid search),Captures nonlinearity with controlled complexity,Can overfit without strict CV
+"Small n, noisy labels/artifacts",Robust scaling + artifact-aware feature cleaning,Regularized logistic + class weighting,Stable probabilities and interpretable coefficients,May miss complex interactions
+Imbalanced small dataset,Same as above + minority-safe augmentation in train only,Balanced Random Forest / weighted SVM,Improves minority recall,Synthetic bias or unstable feature importances
+Subject-independent evaluation required,Per-subject normalization + domain-stable features,Linear model or shallow tree ensemble,Better generalization under domain shift,Performance drop vs within-subject setup

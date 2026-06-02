@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "sampling_rate_hz": 128,
+    "segment_seconds": 5,
+    "segment_samples": 640,
+    "total_samples": 24320,
+    "total_segments": 38
+  },
+  "odd_vs_even_hjorth": {
+    "activity": {
+      "test": "Welch_t_test",
+      "statistic": -1.4319780524203274,
+      "p_value": 0.16093081205237034,
+      "normality_p_group_a": 0.10737320122247573,
+      "normality_p_group_b": 0.4063233438394653,
+      "odd_mean": 475.24502673739556,
+      "even_mean": 629.7833110410735,
+      "odd_std": 309.464903600305,
+      "even_std": 354.283814019235
+    },
+    "mobility": {
+      "test": "Mann_Whitney_U",
+      "statistic": 248.0,
+      "p_value": 0.05045949281471513,
+      "normality_p_group_a": 0.013954619335998078,
+      "normality_p_group_b": 3.64248620094374e-05,
+      "odd_mean": 0.32575071831427566,
+      "even_mean": 0.28668056345476856,
+      "odd_std": 0.10046595907483821,
+      "even_std": 0.10175774872948266
+    },
+    "complexity": {
+      "test": "Welch_t_test",
+      "statistic": -1.4889761654639413,
+      "p_value": 0.14521036265046994,
+      "normality_p_group_a": 0.8236672962270397,
+      "normality_p_group_b": 0.07121970388996351,
+      "odd_mean": 3.5182721016339626,
+      "even_mean": 3.8692636758705548,
+      "odd_std": 0.715609303013208,
+      "even_std": 0.7373456520660333
+    }
+  },
+  "among_hjorth_parameters_all_segments": {
+    "global_test": {
+      "test": "Friedman_on_zscored_parameters",
+      "statistic": 1.9473684210526017,
+      "p_value": 0.37768898595171796
+    },
+    "posthoc_pairwise_wilcoxon_holm": [
+      {
+        "pair": "activity_vs_mobility",
+        "statistic": 350.0,
+        "raw_p_value": 0.7743196677474771,
+        "holm_corrected_p_value": 1.0
+      },
+      {
+        "pair": "activity_vs_complexity",
+        "statistic": 314.0,
+        "raw_p_value": 0.421044722374063,
+        "holm_corrected_p_value": 1.0
+      },
+      {
+        "pair": "mobility_vs_complexity",
+        "statistic": 313.0,
+        "raw_p_value": 0.4127561237619375,
+        "holm_corrected_p_value": 1.0
+      }
+    ]
+  }
+}
